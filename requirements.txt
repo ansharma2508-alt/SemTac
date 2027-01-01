@@ -1,0 +1,3 @@
+# Direct runtime dependency for SemTac.
+# All other modules used by SemTac are part of the Python standard library.
+streamlit>=1.69.0,<2.0.0
